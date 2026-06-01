@@ -1,0 +1,7 @@
+ai-seo-agent/
+__pycache__/
+*.pyc
+.env
+.vscode/
+flask_session_dir/
+.DS_Store

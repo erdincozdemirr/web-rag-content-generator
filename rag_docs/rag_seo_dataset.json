@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Güneş Paneli Kurulumu",
+    "content": "Güneş paneli kurulumu, sistemin verimli çalışması için kritik bir süreçtir. Kurulumdan önce panelin yönü, eğimi ve gölgeleme riskleri değerlendirilmelidir. Genellikle güney cephe tercih edilir ve eğim açısı 30-35 derece arasında olmalıdır. Montaj sırasında kullanılan bağlantı elemanlarının paslanmaz ve dayanıklı olması uzun ömür için önemlidir. Ayrıca, paneller ile çatı arasında yeterli hava boşluğu bırakılmalıdır."
+  },
+  {
+    "title": "Devlet Teşvikleri",
+    "content": "Birçok ülke, bireysel güneş enerji sistemlerinin yaygınlaşması için çeşitli teşvikler sunmaktadır. Bu teşvikler arasında vergi indirimleri, kurulum hibeleri ve enerji geri satış garantileri yer alır. Türkiye'de ise çatı tipi güneş enerjisi sistemlerinde elektrik üretimi yapan bireyler, ihtiyaç fazlası enerjiyi şebekeye satabilir. Bu uygulama ile yatırımın geri dönüş süresi kısalmaktadır. Teşvik başvuruları için EPDK ve TEDAŞ üzerinden işlem yapılmalıdır."
+  },
+  {
+    "title": "Bakım ve Temizlik",
+    "content": "Güneş panellerinin düzenli bakımı, performanslarını korumak açısından büyük önem taşır. Yılda en az iki kez temizlik yapılması önerilir. Kirlilik, toz, kuş pisliği gibi unsurlar panel verimliliğini %20'ye kadar düşürebilir. Temizlik için sabunlu su ve yumuşak bir sünger kullanılmalı, yüksek basınçlı su tercih edilmemelidir. Ayrıca bağlantı noktalarının oksitlenip oksitlenmediği periyodik olarak kontrol edilmelidir."
+  },
+  {
+    "title": "Inverter Seçimi",
+    "content": "Inverter, güneş panellerinden gelen doğru akımı alternatif akıma çeviren cihazdır. Sistemin verimli çalışması için doğru inverter seçimi yapılmalıdır. Mikro inverterler her paneli ayrı kontrol ettiği için gölgelenme gibi sorunları azaltır. String inverterler ise daha ekonomik ancak sistemin tümünü etkileyebilecek tek nokta arızası riski taşır. Inverter seçerken çıkış kapasitesi, verimlilik oranı ve üretici garantisi dikkate alınmalıdır."
+  },
+  {
+    "title": "Maliyet Hesaplama",
+    "content": "Bir güneş enerji sisteminin toplam maliyeti, panel sayısı, inverter tipi, kurulum alanı ve ek bileşenlere göre değişir. Ortalama bir ev için 4-6 kW’lık bir sistem yeterlidir ve 2024 itibarıyla maliyetler 100.000 – 160.000 TL arasında değişmektedir. Yatırımın geri dönüş süresi, aylık elektrik faturası miktarına ve devlet teşviklerine bağlı olarak genellikle 5-8 yıldır. Ayrıca bakım maliyetleri de yıllık %1-2 seviyesindedir."
+  }
+]
